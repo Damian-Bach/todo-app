@@ -1,0 +1,16 @@
+# Pliki systemowe
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Ustawienia edytorów
+.vscode/
+.idea/
+*.swp
+
+# Logi i pliki tymczasowe
+*.log
+*.tmp
+
+# Zależności
+node_modules/
