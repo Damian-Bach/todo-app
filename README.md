@@ -24,7 +24,7 @@ Aplikacja nie wymaga instalowania dodatkowych narzędzi ani serwera.
 
 1. Sklonuj repozytorium:
    ```bash
-   git clone [https://github.com/Damian-Bach/todo-app.git](https://github.com/Damian-Bach/todo-app.git)
+   git clone https://github.com/Damian-Bach/todo-app.git
    ```
 2. Wejdź do katalogu projektu:
    ```bash
