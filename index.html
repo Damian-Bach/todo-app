@@ -3,11 +3,39 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Lista Zadań</title>
+  <title>Lista Zadań (To-Do App)</title>
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <main>
-    <h1>Lista Zadań</h1>
+  <main class="app-container">
+    <header class="app-header">
+      <h1>Lista Zadań</h1>
+      <p class="subtitle">Planuj i śledź swoje codzienne zadania</p>
+    </header>
+
+    <form id="todo-form" class="todo-form">
+      <input
+        type="text"
+        id="todo-input"
+        class="todo-input"
+        placeholder="Wpisz nowe zadanie..."
+        autocomplete="off"
+        required
+      >
+      <button type="submit" class="btn-add">Dodaj</button>
+    </form>
+
+    <div class="controls">
+      <div class="filters" role="group" aria-label="Filtruj zadania">
+        <button type="button" class="filter-btn active" data-filter="all">Wszystkie</button>
+        <button type="button" class="filter-btn" data-filter="active">Aktywne</button>
+        <button type="button" class="filter-btn" data-filter="completed">Ukończone</button>
+      </div>
+      <span id="tasks-counter" class="tasks-counter">Pozostało: 0</span>
+    </div>
+
+    <ul id="todo-list" class="todo-list"></ul>
+    <p id="empty-state" class="empty-state">Brak zadań do wyświetlenia.</p>
   </main>
 </body>
 </html>
